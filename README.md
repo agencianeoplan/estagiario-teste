@@ -68,9 +68,15 @@ Você pode usar **qualquer stack** para desenvolver o teste.
 ### Exemplos (não obrigatórios):
 - Frontend: HTML e Javascript puro, React, Vue, Next.js, etc.
 
+#### como criar um projeto vite
+
+1. Roda o comando de configuração do setup
+```
+pnpm create vite
+```
+
+2. Escolha se o projeto é vue, react (mas pode optar por consumir api usando javascript puro, fica a seu critério)
+
 ## Entrega
-- Repositório Git **ou** arquivo `.zip`
-- Arquivo `README.md` contendo:
-  - Como rodar o projeto
-  - Tecnologias utilizadas
-  - Observações ou decisões técnicas (se houver)
+- Enviar o arquivo `.zip`, pode salvar e levar para casa queira incrementar mais coisas e deixa como portfólio no futuro
+- Criar outro README.md ou um arquivo.txt de observações ou decisões técnicas (se houver)
